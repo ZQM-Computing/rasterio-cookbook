@@ -94,7 +94,7 @@ python examples/02-windowed-reads/benchmark.py --width 8192 --height 8192 --bloc
 
 The benchmark writes a deterministic compressed synthetic raster in a temporary directory, runs each read strategy against the same data, verifies the exact pixel sum on every repeat, and reports median/min/max elapsed time and window count. It reports observations rather than asserting a performance winner: GDAL's block cache, compression, storage, memory, and window alignment affect results. Keep dimensions and cache settings identical when comparing runs; record Rasterio/GDAL versions and hardware alongside results. Start with modest dimensions before increasing memory and disk requirements.
 
-## Tests and continuous integration
+## Validation
 
 - [tests/test_examples.py](tests/test_examples.py) checks Python syntax and executes all three examples in temporary directories.
 - [requirements-test.txt](requirements-test.txt) declares the test dependencies.
