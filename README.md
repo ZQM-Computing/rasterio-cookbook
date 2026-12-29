@@ -15,7 +15,7 @@ A practical **Rasterio cookbook** for Python raster workflows. The repository cu
 
 ## Repository role and status
 
-**Status:** Active, public. The first two executable patterns and automated tests are implemented.
+**Status:** Active, public. Three executable synthetic-data patterns (01–03) and automated tests are implemented; pattern 04 is present as design-only code and is not executed or covered by tests.
 
 **Scope:** Rasterio examples and regression tests. This repository is part of the [ZQM Computing geospatial cookbook series](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
