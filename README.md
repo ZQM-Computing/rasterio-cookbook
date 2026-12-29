@@ -13,6 +13,10 @@
 
 A practical **Rasterio cookbook** for Python raster workflows. The repository currently contains three executable, synthetic-data examples for GeoTIFF read/write, windowed reads, and reprojection, plus a design-only COG-layout example (04) that is not yet executed or covered by tests. Validate each pattern against your own data, software versions, and operating environment before adopting it.
 
+## Purpose and scope
+
+A practical Rasterio cookbook for reproducible Python raster workflows. The repository contains three executable synthetic-data examples for GeoTIFF read/write, windowed reads, and reprojection, plus a design-only COG-layout example that is not executed or covered by tests. It is intended for Python geospatial developers; it does not provide real-world raster data or establish production readiness.
+
 ## Status
 
 **Status:** Active, public. Three executable synthetic-data patterns (01–03) and automated tests are implemented; pattern 04 is present as design-only code and is not executed or covered by tests.
@@ -51,7 +55,7 @@ python -m pytest -q
 
 The test suite runs the read/write, windowed-read, and reprojection examples in temporary directories and checks output dimensions, CRS, pixel values, NoData, and finite transformed values. To run an example manually, use a disposable working directory because scripts write beneath `./output` relative to the current directory. Example 04 is design-only, is not executed by the tests, and its layout checks are explicitly not full COG conformance. Do not present it as validated.
 
-## Quickstart
+## Implemented patterns
 
 | # | Example | What it demonstrates |
 |---|---|---|
