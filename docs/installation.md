@@ -3,8 +3,8 @@
 ## Supported local environment
 
 - Python 3.11 or newer.
-- Rasterio with a compatible GDAL runtime.
-- NumPy.
+- Python 3.11 resolves Rasterio 1.4.x; Python 3.12+ resolves Rasterio 1.5.x. Rasterio 1.5+ requires Python >=3.12, NumPy >=2, and GDAL >=3.8.
+- Rasterio with its compatible GDAL runtime and NumPy.
 - The repository's `requirements-test.txt` for the configured pytest suite.
 
 Create an isolated environment:
