@@ -34,9 +34,9 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 ## Prerequisites
 
-- Python 3.11 or newer
+- Python 3.11 or newer; the dependency constraints select Rasterio 1.4.x on Python 3.11 and Rasterio 1.5+ on Python 3.12+.
 - Rasterio and its compatible GDAL runtime
-- NumPy
+- NumPy (Rasterio 1.5+ requires NumPy 2+).
 
 For local testing, install the test dependencies:
 
