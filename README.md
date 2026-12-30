@@ -28,6 +28,10 @@ Python geospatial developers who need reproducible examples for reading, writing
 
 **Evidence boundary:** The examples use generated synthetic rasters. CI runs the repository's configured tests; passing those tests does not establish production readiness, COG conformance, performance at scale, or suitability for every dataset.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - Python 3.11 or newer
